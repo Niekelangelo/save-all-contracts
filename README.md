@@ -1,28 +1,18 @@
 # Smart Contract Downloader
 
-This is a smart contract downloader which uses Etherscan, PolygonScan and BSCScan API to get verified contracts source code.
+This is a smart contract downloader which can download all contracts from a verified contract address on any EVM compatible chain with one private key. 
 
 After finding the desired contract you can download the package as a compressed zip file.
 
 Also feel free to open an issue for any feature request, bugs, etc.
 
-## Also try the CLI tool
-
-```
-npx smart-contract-downloader
-```
-
 ## Adding a new network
 
-Edit [`networks.ts`](https://github.com/amimaro/smart-contract-downloader/blob/main/networks.ts) file to add a new blockchain explorer option.
+Edit [`networks.ts`](https://github.com/Niekelangelo/save-all-contracts/blob/main/networks.ts) file to add a new blockchain explorer option.
 
 It is not necessary to fill in all the fields unless you know the API and want to do your own tests.
 
 Otherwise, you can open an issue with the address of the blockchain to be added.
-
-## Development - Getting started
-
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 
 ### Available Scripts
@@ -52,7 +42,7 @@ Your app is ready to be deployed!
 
 ## License
 
-MIT [LICENSE.md](LICENSE.md)
+MIT [LICENSE.md](LICENSE.md)s
 
 ## Contributing
 
@@ -63,4 +53,3 @@ Pull Requests are welcome.
 3. Commit your changes (`git commit -am 'Add some feature'`)
 4. Push to the branch (`git push origin new-feature`)
 5. Create new Pull Request
-
